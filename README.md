@@ -43,3 +43,9 @@ The site has no server-side account system, telemetry, authenticated forge integ
 The required feature identifiers are fixed independently of the implementation inventory. The acceptance guard rejects missing identifiers and fabricated completion evidence. Incomplete contracts remain explicitly incomplete, even if a useful browser-local subset works. Documentation coverage and implementation proof are separate.
 
 Nothing in this repository grants permission to publish private configuration, credentials, personal wording, or machine-specific details.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
